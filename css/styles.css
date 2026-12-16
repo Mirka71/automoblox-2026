@@ -10,6 +10,26 @@ nav {
 
 /* Change logo height */
 nav img {
-    height: 80px;
+    height: 5vw;
 }
 
+.nav-links a{
+    padding: 0px 25px 0px 25px;
+    text-decoration: none;
+    color: rgb(116, 0, 0);
+}
+
+/* Create space above nav links and add background blur effect for readability */
+.nav-links{
+    padding-top: 1rem;
+    background: rgba(255, 255, 255, 0.33);
+    border: 1px solid rgba(228, 249, 255, 0.5);
+    backdrop-filter: blur(10px);
+    border-radius: 5rem;
+}
+
+.nav-links a:hover{
+    text-decoration: underline;
+    color: rgb(200, 14, 14);
+
+}
