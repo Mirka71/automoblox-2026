@@ -1,0 +1,15 @@
+/* Center nav and stack nav ontop of the carousel images */
+nav {
+    position: absolute;
+    width: 100%;
+    z-index: 8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Change logo height */
+nav img {
+    height: 80px;
+}
+

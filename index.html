@@ -31,35 +31,15 @@
         </nav>
 
         <!-- Bootstrap Carousel -> https://getbootstrap.com/docs/6.0/components/carousel/-->
-        <div id="carouselCars" class="carousel slide" data-bs-ride="carousel">
+        <div id="carouselCars" class="carousel caroousel-overlay slide" data-bs-ride="carousel">
 
             <article class="carousel-inner">
 
-                <div class="carousel-indicators">
-
-                    <!-- Add Buttons -->
-                    <button type="button" data-bs-target="#carouselCars" data-bs-slide-to="0" class="active" aria-current="true" aria-label="a9">
-                    </button>
-
-                    <button type="button" data-bs-target="#carouselCars" data-bs-slide-to="1" aria-label="a9s">
-                    </button>
-
-                    <button type="button" data-bs-target="#carouselCars" data-bs-slide-to="2" aria-label="m9">
-                    </button>
-
-                    <button type="button" data-bs-target="#carouselCars" data-bs-slide-to="3" aria-label="s9">
-                    </button>
-
-                    <button type="button" data-bs-target="#carouselCars" data-bs-slide-to="4" aria-label="t9"></button>
-
-                    <button type="button" data-bs-target="#carouselCars" data-bs-slide-to="5" aria-label="x9">
-                    </button>
-                </div>  
-
+                  
                     <!-- Pictures -->
                     <!-- a9 Image -->
                     <figure class="carousel-item active">
-                        <img src="images/a9_large.jpg" class="w-100 p-3" alt="Image of an orange wooden Automoblox car."/>
+                        <img src="images/a9_large.jpg" class="d-block w-100" alt="Image of an orange wooden Automoblox car."/>
                         <figcaption class="carousel-caption">
                             <h3>a9</h3>
                             <a href="cars/a9.html">Explore</a>
@@ -70,7 +50,7 @@
 
                     <!-- a9s Image -->
                     <figure class="carousel-item">
-                        <img src="images/a9s_large.jpg" class="w-100 p-3" alt="Image of a silver wooden Automoblox car."/>
+                        <img src="images/a9s_large.jpg" class="d-block w-100" alt="Image of a silver wooden Automoblox car."/>
 
                         <figcaption class="carousel-caption">
                             <h3>a9s</h3>
@@ -80,7 +60,7 @@
 
                     <!-- m9 Image -->
                     <figure class="carousel-item">
-                        <img src="images/m9_large.jpg" class="w-100 p-3" alt="Image of a light blue wooden Automoblox car."/>
+                        <img src="images/m9_large.jpg" class="d-block w-100" alt="Image of a light blue wooden Automoblox car."/>
 
                         <figcaption class="carousel-caption">
                             <h3>m9</h3>
@@ -91,7 +71,7 @@
 
                     <!-- s9 Image -->
                     <figure class="carousel-item">
-                        <img src="images/s9_large.jpg" class="w-100 p-3" alt="Image of a dark blue wooden Automoblox car."/>
+                        <img src="images/s9_large.jpg" class="d-block w-100" alt="Image of a dark blue wooden Automoblox car."/>
 
                         <figcaption class="carousel-caption">
                             <h3>s9</h3>
@@ -101,7 +81,7 @@
 
                     <!-- t9 Image -->
                     <figure class="carousel-item">
-                        <img src="images/t9_large.jpg" class="w-100 p-3" alt="Image of a green wooden Automoblox truck."/>
+                        <img src="images/t9_large.jpg" class="d-block w-100" alt="Image of a green wooden Automoblox truck."/>
 
                         <figcaption class="carousel-caption">
                             <h3>t9</h3>
@@ -112,7 +92,7 @@
 
                     <!-- x9 Image -->
                     <figure class="carousel-item">
-                        <img src="images/x9_large.jpg" class="w-100 p-3" alt="Image of a purple wooden Automoblox car."/>
+                        <img src="images/x9_large.jpg" class="d-block w-100" alt="Image of a purple wooden Automoblox car."/>
 
                         <figcaption class="carousel-caption">
                             <h3>x9</h3>
@@ -121,23 +101,50 @@
                     </figure>
             </article>
 
-            <!-- Previous Button -->
-            <button class="carousel-control-prev" type="button" data-bs-target="#carouselCars" data-bs-slide="prev">
+            <article class="carousel-overlay-controls">
+                <div>
+                    <!-- Previous Button -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselCars" data-bs-slide="prev" aria-hidden="true">
+                       
 
-                <!-- Left Chevron from https://icons.getbootstrap.com/icons/chevron-left/ -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-left" viewBox="0 0 16 16" aria-hidden="true">
-                <path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
-                </svg>
-                </button>
+                        <!-- Left Chevron from https://icons.getbootstrap.com/icons/chevron-left/ -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-left" viewBox="0 0 16 16" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
+                        </svg>
+                      
+                    </button>
 
-            <!-- Right Chevron from https://icons.getbootstrap.com/icons/chevron-right/ -->
-            <button class="carousel-control-next" type="button" data-bs-target="#carouselCars" data-bs-slide="next">
+                    <!-- Right Chevron from https://icons.getbootstrap.com/icons/chevron-right/ -->
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselCars" data-bs-slide="next">
 
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-right" viewBox="0 0 16 16" aria-hidden="true">
-                    <path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708"/>
-                </svg>
-            </button>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-right" viewBox="0 0 16 16" aria-hidden="true">
+                            <path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708"/>
+                        </svg>
+                    </button>
 
+
+                    <article class="carousel-indicators">
+                        <!-- Add Buttons -->
+                        <button type="button" data-bs-target="#carouselCars" data-bs-slide-to="0" class="active" aria-current="true" aria-label="a9">
+                        </button>
+
+                        <button type="button" data-bs-target="#carouselCars" data-bs-slide-to="1" aria-label="a9s">
+                        </button>
+
+                        <button type="button" data-bs-target="#carouselCars" data-bs-slide-to="2" aria-label="m9">
+                        </button>
+
+                        <button type="button" data-bs-target="#carouselCars" data-bs-slide-to="3" aria-label="s9">
+                        </button>
+
+                        <button type="button" data-bs-target="#carouselCars" data-bs-slide-to="4" aria-label="t9"></button>
+
+                        <button type="button" data-bs-target="#carouselCars" data-bs-slide-to="5" aria-label="x9">
+                        </button>
+                    </article>
+                </div>
+            </article>
+            
         </div>
 
     </section>
