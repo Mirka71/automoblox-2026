@@ -31,7 +31,7 @@
         </nav>
 
         <!-- Bootstrap Carousel -> https://getbootstrap.com/docs/6.0/components/carousel/-->
-        <div id="carouselCars" class="carousel caroousel-overlay slide" data-bs-ride="carousel">
+        <div id="carouselCars" class="carousel slide" data-bs-ride="carousel">
 
             <article class="carousel-inner">
 
@@ -101,17 +101,17 @@
                     </figure>
             </article>
 
-            <article class="carousel-overlay-controls">
+            <article >
                 <div>
                     <!-- Previous Button -->
                     <button class="carousel-control-prev" type="button" data-bs-target="#carouselCars" data-bs-slide="prev" aria-hidden="true">
-                       
 
                         <!-- Left Chevron from https://icons.getbootstrap.com/icons/chevron-left/ -->
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-left" viewBox="0 0 16 16" aria-hidden="true">
                         <path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0"/>
                         </svg>
-                      
+                        <!-- Labels for screenreaders -->
+                      <span class="visually-hidden">Previous</span>
                     </button>
 
                     <!-- Right Chevron from https://icons.getbootstrap.com/icons/chevron-right/ -->
@@ -120,12 +120,13 @@
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-right" viewBox="0 0 16 16" aria-hidden="true">
                             <path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708"/>
                         </svg>
+                        <span class="visually-hidden">Next</span>
                     </button>
 
 
                     <article class="carousel-indicators">
                         <!-- Add Buttons -->
-                        <button type="button" data-bs-target="#carouselCars" data-bs-slide-to="0" class="active" aria-current="true" aria-label="a9">
+                        <button type="button" data-bs-target="#carouselCars" data-bs-slide-to="0" class="active" aria-label="a9">
                         </button>
 
                         <button type="button" data-bs-target="#carouselCars" data-bs-slide-to="1" aria-label="a9s">
@@ -154,7 +155,7 @@
 
 
     <!-- link Bootstrap JS -->
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 
     <!-- JS File link -->
     <script src="js/script.js"></script>
