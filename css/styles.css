@@ -6,6 +6,10 @@
 body{
     background-color: rgb(255, 255, 255);
 }
+/* Add some space to the bottom of carousel */
+.hero{
+    padding-bottom: 10rem;
+}
 /* Center nav and stack nav ontop of the carousel images */
 nav {
     position: absolute;
@@ -39,22 +43,21 @@ nav img {
 .nav-links a:hover{
     text-decoration: underline;
     color: rgb(200, 14, 14);
-
 }
 
 /* Centered h3 Car Carousel heading */
-figcaption h3{
+.carousel-caption h3{
     color: rgb(116, 0, 0);
 }
 /* "Explore" -> Centered <a> Car Carousel */
-figcaption a{
+.carousel-caption a{
     display: flex;
     justify-content: center;
     text-decoration: none;
 }
 
 /* "Explore" Button */
-figcaption button {
+.carousel-caption button {
     border-radius: 1rem;
     box-shadow: 0 3px 6px 0 rgba(131, 131, 131, 0.693);
     border: 0;
@@ -62,14 +65,15 @@ figcaption button {
 }
 
 /* "Explore" Button Hover Effects*/
-figcaption button:hover {
+.carousel-caption button:hover {
     border-radius: 1rem;
     box-shadow: 0 2px 5px 0 var(--heading-color);
     border: 0;
     border-top: 1px solid rgb(200, 14, 14);
+    transition: 0.6s;
 }
 
-
+/* Carousel Next/Prev Icons */
 .carousel-control-next  svg {
     color: rgb(255, 25, 25);
     height: 3rem;
@@ -81,5 +85,22 @@ figcaption button:hover {
     width: 3rem;
 }
 
+/* Styling the s9r release */
+.section-s9r h2{
+    text-align: center;
+}
 
+.section-s9r{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.promo-s9r{
+    text-align: center;
+}
+
+
+footer{
+    padding-top: 12rem;
+}
 
