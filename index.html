@@ -6,7 +6,7 @@
     <title>Automoblox</title>
 
      <!-- Bootstrap CSS link -->
-     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 
       <!-- CSS file link -->
       <link rel="stylesheet" href="css/styles.css" />
@@ -101,10 +101,10 @@
                     </figure>
             </article>
 
-            <article >
-                <div>
+            <article>
+                <div class="row">
                     <!-- Previous Button -->
-                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselCars" data-bs-slide="prev" aria-hidden="true">
+                    <button class="carousel-control-prev col-1" type="button" data-bs-target="#carouselCars" data-bs-slide="prev" aria-hidden="true">
 
                         <!-- Left Chevron from https://icons.getbootstrap.com/icons/chevron-left/ -->
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-left" viewBox="0 0 16 16" aria-hidden="true">
@@ -113,9 +113,11 @@
                         <!-- Labels for screen readers -->
                       <span class="visually-hidden">Previous</span>
                     </button>
-
+                    <article class="col-10">
+                        
+                    </article>
                     <!-- Right Chevron from https://icons.getbootstrap.com/icons/chevron-right/ -->
-                    <button class="carousel-control-next" type="button" data-bs-target="#carouselCars" data-bs-slide="next">
+                    <button class="carousel-control-next col-1" type="button" data-bs-target="#carouselCars" data-bs-slide="next">
 
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-right" viewBox="0 0 16 16" aria-hidden="true">
                             <path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708"/>
@@ -155,7 +157,7 @@
 
 
     <!-- link Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
     <!-- JS File link -->
     <script src="js/script.js"></script>

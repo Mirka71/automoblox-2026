@@ -1,3 +1,11 @@
+/* Created CSS variables */
+:root{
+    --heading-color: rgb(116, 0, 0);
+}
+
+body{
+    background-color: rgb(255, 255, 255);
+}
 /* Center nav and stack nav ontop of the carousel images */
 nav {
     position: absolute;
@@ -16,7 +24,7 @@ nav img {
 .nav-links a{
     padding: 0px 25px 0px 25px;
     text-decoration: none;
-    color: rgb(116, 0, 0);
+    color: var(--heading-color);
 }
 
 /* Create space above nav links and add background blur effect for readability */
@@ -33,3 +41,27 @@ nav img {
     color: rgb(200, 14, 14);
 
 }
+
+/* Centered h3 Car Carousel heading */
+figcaption h3{
+    color: rgb(116, 0, 0);
+}
+/* Centered <a> Car Carousel */
+figcaption a{
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.carousel-control-next  svg {
+    color: rgb(255, 25, 25);
+    height: 3rem;
+    width: 3rem;
+}
+.carousel-control-prev svg {
+    color: rgb(255, 25, 25);
+    height: 3rem;
+    width: 3rem;
+}
+
+
