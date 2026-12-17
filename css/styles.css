@@ -95,6 +95,16 @@ nav img {
     flex-direction: column;
     align-items: center;
 }
+
+/* s9r Image blur */
+.section-s9r img{
+    filter: blur(10px);
+}
+.section-s9r img:hover{
+    filter: blur(0px);
+    transition: 1s;
+} 
+
 .promo-s9r{
     text-align: center;
 }
