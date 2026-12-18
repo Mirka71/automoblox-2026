@@ -133,6 +133,13 @@ nav img {
 .measure-plank{
         padding: 15rem 0 10rem 0;
 }
+.measure-plank h3{
+    text-align: center;
+    padding-bottom: 2vw;
+}
+.measure-plank figcaption{
+    padding: 2vw 7vw 5vw 7vw;
+}
 
 /* Tools and meeting images */
 .tools img{
@@ -144,6 +151,20 @@ nav img {
     padding: 3rem;
     height: 500px;
 }
+.tools figcaption{
+    padding: 0 5vw 5vw 5vw;
+}
+.meeting figcaption{
+    padding: 0 5vw 5vw 5vw;
+}
+.tools h3{
+    text-align: center;
+}
+.meeting h3{
+    text-align: center;
+}
+
+
 footer{
     padding-top: 12rem;
 }
