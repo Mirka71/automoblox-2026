@@ -66,7 +66,6 @@ nav img {
 
 /* "Explore" Button Hover Effects*/
 .carousel-caption button:hover {
-    border-radius: 1rem;
     box-shadow: 0 2px 5px 0 var(--heading-color);
     border: 0;
     border-top: 1px solid rgb(200, 14, 14);
@@ -108,7 +107,18 @@ nav img {
 .promo-s9r{
     text-align: center;
 }
-
+.promo-s9r button{
+    border-radius: 1rem;
+    box-shadow: 0 3px 6px 0 rgba(131, 131, 131, 0.693);
+    border: 0;
+    border-top: 1px solid #cacaca;
+}
+.promo-s9r button:hover{
+    box-shadow: 0 2px 5px 0 var(--heading-color);
+    border: 0;
+    border-top: 1px solid rgb(14, 33, 200);
+    transition: 0.6s;
+}
 
 footer{
     padding-top: 12rem;
