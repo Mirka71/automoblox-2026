@@ -1,9 +1,9 @@
-/* Created CSS variables */
-:root{
+Created CSS variables
+:root {
     --heading-color: rgb(116, 0, 0);
 }
 
-body{
+body {
     background-color: rgb(255, 255, 255);
 }
 
@@ -11,9 +11,10 @@ body{
 /* HOMEPAGE */
 
 /* Add some space to the bottom of carousel */
-.hero{
+.hero {
     padding-bottom: 10rem;
 }
+
 /* Center nav and stack nav ontop of the carousel images */
 nav {
     position: absolute;
@@ -29,14 +30,14 @@ nav img {
     height: 5vw;
 }
 
-.nav-links a{
+.nav-links a {
     padding: 0px 25px 0px 25px;
     text-decoration: none;
     color: var(--heading-color);
 }
 
 /* Create space above nav links and add background blur effect for readability */
-.nav-links{
+.nav-links {
     padding-top: 1rem;
     background: rgba(255, 255, 255, 0.33);
     border: 1px solid rgba(228, 249, 255, 0.5);
@@ -44,17 +45,18 @@ nav img {
     border-radius: 5rem;
 }
 
-.nav-links a:hover{
+.nav-links a:hover {
     text-decoration: underline;
     color: rgb(200, 14, 14);
 }
 
 /* Centered h3 Car Carousel heading */
-.carousel-caption h3{
+.carousel-caption h3 {
     color: rgb(116, 0, 0);
 }
+
 /* "Explore" -> Centered <a> Car Carousel */
-.carousel-caption a{
+.carousel-caption a {
     display: flex;
     justify-content: center;
     text-decoration: none;
@@ -77,11 +79,12 @@ nav img {
 }
 
 /* Carousel Next/Prev Icons */
-.carousel-control-next  svg {
+.carousel-control-next svg {
     color: rgb(255, 25, 25);
     height: 3rem;
     width: 3rem;
 }
+
 .carousel-control-prev svg {
     color: rgb(255, 25, 25);
     height: 3rem;
@@ -89,35 +92,39 @@ nav img {
 }
 
 /* Styling the s9r release */
-.section-s9r h2{
+.section-s9r h2 {
     text-align: center;
 }
 
-.section-s9r{
+.section-s9r {
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
 /* s9r Image blur */
-.section-s9r img{
+.section-s9r img {
     filter: blur(10px);
 }
-.section-s9r img:hover{
+
+.section-s9r img:hover {
     filter: blur(0px);
     transition: 1s;
-} 
-.promo-s9r{
+}
+
+.promo-s9r {
     text-align: center;
 }
+
 /* "Discover The s9r" Button */
-.promo-s9r button{
+.promo-s9r button {
     border-radius: 1rem;
     box-shadow: 0 3px 6px 0 rgba(131, 131, 131, 0.693);
     border: 0;
     border-top: 1px solid #cacaca;
 }
-.promo-s9r button:hover{
+
+.promo-s9r button:hover {
     box-shadow: 0 2px 5px 0 var(--heading-color);
     border: 0;
     border-top: 1px solid rgb(14, 33, 200);
@@ -125,50 +132,75 @@ nav img {
 }
 
 /* Setting dimensions for woodworking image */
-.measure-plank img{
+.measure-plank img {
     width: 100%;
     height: 200px;
     object-fit: cover;
 }
-.measure-plank{
-        padding: 15rem 0 10rem 0;
+
+.measure-plank {
+    padding: 15rem 0 10rem 0;
 }
-.measure-plank h3{
+
+.measure-plank h3 {
     text-align: center;
     padding-bottom: 2vw;
 }
-.measure-plank figcaption{
+
+.measure-plank figcaption {
     padding: 2vw 7vw 5vw 7vw;
 }
 
 /* Tools and meeting images */
-.tools img{
+.tools img {
     padding: 3rem;
     height: 500px;
     object-fit: cover;
     border-radius: 5rem;
 }
-.meeting img{
+
+.meeting img {
     padding: 3rem;
-    height: 500px;  
+    height: 500px;
     border-radius: 5rem;
 }
-.tools figcaption{
+
+.tools figcaption {
     padding: 0 5vw 5vw 5vw;
 
 }
-.meeting figcaption{
+
+.meeting figcaption {
     padding: 0 5vw 5vw 5vw;
 }
-.tools h3{
+
+.tools h3 {
     text-align: center;
 }
-.meeting h3{
+
+.meeting h3 {
     text-align: center;
 }
-
-
-footer{
-    padding-top: 12rem;
+.supporting-imagery{
+    padding-bottom: 12rem;
 }
 
+
+footer {
+    padding-top: 5rem;
+    box-shadow: 0 -3px 7px 0px rgba(131, 131, 131, 0.693);
+}
+/* Used CSS Grid to make anchors into columns  */
+.footer-links{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+}
+.footer-links a{
+    text-decoration: none;
+    color: rgb(116, 0, 0);
+}
+footer p{
+    text-align: center;
+    padding-top: 5rem;
+}
