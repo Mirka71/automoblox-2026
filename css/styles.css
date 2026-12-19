@@ -193,7 +193,7 @@ footer {
 /* Used CSS Grid to make anchors into columns  */
 .footer-links{
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     text-align: center;
 }
 .footer-links a{
