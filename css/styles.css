@@ -204,3 +204,12 @@ footer p{
     text-align: center;
     padding-top: 5rem;
 }
+
+/* COLLECTION PAGE */
+.collection-cards{
+    padding: 9rem 0 19rem 0;
+}
+.collection-cards h3{
+    text-align: center;
+    padding-bottom: 3rem; 
+}
