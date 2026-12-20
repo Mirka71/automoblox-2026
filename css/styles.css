@@ -1,18 +1,25 @@
 /* Import Montserrat Font from Google Fonts: https://fonts.google.com/specimen/Montserrat */
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+/* Import Google Sans Font from Google Fonts: https://fonts.google.com/specimen/Google+Sans */
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
 
 /* Created CSS variables */
 :root {
     --heading-color: rgb(116, 0, 0);
     --heading-font: 'Montserrat';
+    --body-font: 'Google Sans';
 }
 
 body {
     background-color: rgb(255, 255, 255);
 }
 
+/* Montserrat Font For Headings */
 h1, h2, h3, a {
     font-family: var(--heading-font), Arial, Helvetica, sans-serif;
+}
+p, div{
+    font-family: var(--body-font);
 }
 
 
