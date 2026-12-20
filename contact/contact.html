@@ -7,8 +7,7 @@
     <title>Contact</title>
 
     <!-- Bootstrap CSS link -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- CSS file link -->
     <link rel="stylesheet" href="../css/styles.css" />
@@ -18,50 +17,91 @@
 
     <nav class="nav">
 
-            <!-- Logo  -->
-            <a href="../index.html">
-                <img src="/images/automoblox_logo.jpg" alt="Automoblox logo" />
-            </a>
-            <!-- Nav Links -->
-            <div class="nav-links">
-                <a href="../index.html">Home</a>
-                <a href="../collection/collection.html">Collection</a>
-                <a href="contact.html">Contact</a>
+        <!-- Logo  -->
+        <a href="../index.html">
+            <img src="/images/automoblox_logo.jpg" alt="Automoblox logo" />
+        </a>
+        <!-- Nav Links -->
+        <div class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="../collection/collection.html">Collection</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <section class="contact-form">
+        <h2>To Contact Us - Please Fill Out The Following Form:</h2>
+        <form>
+            <div>
+                <!-- First Name -->
+                <label for="first-name">Please Enter Your First Name:</label>
+                <input type="text" id="first-name" name="first-name" />
             </div>
-        </nav>
-        
-        <section class="contact-form">
-            <h2>To Contact Us - Please Fill Out The Following Form:</h2>
-            <form>
-                <div>
-                    <!-- First Name -->
-                    <label for="first-name">Please Enter Your First Name:</label>
-                    <input type="text" id="first-name" name="first-name" />
+
+            <!-- Last Name -->
+            <div>
+                <label for="last-name">Please Enter Your Last Name:</label>
+                <input type="text" id="last-name" name="last-name" />
+            </div>
+
+            <!-- Email -->
+            <div>
+                <label for="email">Please Enter Your Email:</label>
+                <input type="email" id="email" name="email" />
+            </div>
+
+            <!-- Phone Number -->
+            <div>
+                <label for="phone">Please Enter Your Phone Number:</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" />
+            </div>
+
+            <button class="submit-button" type="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Q&A Bootstrap Accordion - https://getbootstrap.com/docs/5.3/components/accordion/ -->
+    <section>
+        <h2>Commonly Asked Questions</h2>
+
+        <div class="accordion" id="qaAccordion">
+
+            <!-- First Question Accordion Item -->
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#questionOne" aria-expanded="true" aria-controls="questionOne">
+                        What Is The Return Policy?
+                    </button>
+                </h3>
+                <!-- First Answer -->
+                <div id="questionOne" class="accordion-collapse collapse show" data-bs-parent="qaAccordion">
+                    <div class="accordion-body">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                    </div>
                 </div>
+            </div>
 
-                <!-- Last Name -->
-                 <div>
-                    <label for="last-name">Please Enter Your Last Name:</label>
-                    <input type="text" id="last-name" name="last-name" />
+            <!-- Second Question -->
+             <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#questionTwo" aria-expanded="false" aria-controls="questionTwo">
+                        How Long Does It Take To Restock?
+                    </button>
+                </h3>
+                <!-- Second Answer -->
+                <div id="questionTwo" class="accordion-collapse collapse" data-bs-parent="qaAccordion">
+                    <div class="accordion-body">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                    </div>
                 </div>
+             </div>
 
-                <!-- Email -->
-                <div>
-                    <label for="email">Please Enter Your Email:</label>
-                    <input type="email" id="email" name="email" />
-                </div>
 
-                <!-- Phone Number -->
-                <div>
-                    <label for="phone">Please Enter Your Phone Number:</label>
-                    <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" />
-                </div>
+        </div>
+    </section>
 
-                <button class="submit-button" type="submit">Submit</button>
-            </form>
-        </section>
-
- <!-- Footer -->
+    <!-- Footer -->
     <footer>
         <section class="footer-links">
             <a href="../cars/a9.html">a9</a>
