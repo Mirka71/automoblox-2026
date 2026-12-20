@@ -200,6 +200,22 @@ nav img {
     padding-bottom: 12rem;
 }
 
+/* Using the Perspective property to transform images */
+.tools{
+    perspective: 500px;
+}
+.meeting{
+    perspective: 500px;
+}
+.supporting-imagery img{
+    transition: transform 0.7s ease;
+}
+.tools img:hover{
+    transform: rotateX(10deg);
+}
+.meeting img:hover{
+    transform: rotateX(30deg);
+}
 
 footer {
     padding-top: 5rem;
