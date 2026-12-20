@@ -225,3 +225,14 @@ footer p{
 .car-content{
     padding: 5rem;
 }
+
+/* Q&A Accordion */
+.accordion{
+    justify-content: center;
+}
+.section-accordion h3{
+    text-align: center;
+}
+.section-accordion{
+    padding: 8rem 0 10rem 0;
+}

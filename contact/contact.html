@@ -61,13 +61,13 @@
     </section>
 
     <!-- Q&A Bootstrap Accordion - https://getbootstrap.com/docs/5.3/components/accordion/ -->
-    <section>
-        <h2>Commonly Asked Questions</h2>
+    <section class="section-accordion">
+        <h3>Commonly Asked Questions</h3>
 
-        <div class="accordion" id="qaAccordion">
+        <div class="accordion row" id="qaAccordion">
 
             <!-- First Question Accordion Item -->
-            <div class="accordion-item">
+            <div class="accordion-item col-lg-8 col-md-10 col-12">
                 <h3 class="accordion-header">
                     <button class="accordion-button" type="button" data-bs-toggle="collapse"
                         data-bs-target="#questionOne" aria-expanded="true" aria-controls="questionOne">
@@ -75,7 +75,7 @@
                     </button>
                 </h3>
                 <!-- First Answer -->
-                <div id="questionOne" class="accordion-collapse collapse" data-bs-parent="qaAccordion">
+                <div id="questionOne" class="accordion-collapse collapse" data-bs-parent="#qaAccordion">
                     <div class="accordion-body">
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
                     </div>
@@ -83,14 +83,14 @@
             </div>
 
             <!-- Second Question -->
-             <div class="accordion-item">
+             <div class="accordion-item col-lg-8 col-md-10 col-12">
                 <h3 class="accordion-header">
                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#questionTwo" aria-expanded="false" aria-controls="questionTwo">
                         How Long Does It Take To Restock?
                     </button>
                 </h3>
                 <!-- Second Answer -->
-                <div id="questionTwo" class="accordion-collapse collapse" data-bs-parent="qaAccordion">
+                <div id="questionTwo" class="accordion-collapse collapse" data-bs-parent="#qaAccordion">
                     <div class="accordion-body">
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
                     </div>
@@ -98,23 +98,22 @@
              </div>
 
              <!-- Third Question -->
-              <div class="accordion-item">
+              <div class="accordion-item col-lg-8 col-md-10 col-12">
                 <h3 class="accordion-header">
                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#questionThree" aria-expanded="false" aria-controls="questionThree">
                         Are There Preorders?
                     </button>
                 </h3>
                 <!-- Third Answer -->
-                <div id="questionThree" class="accordion-collapse collapse" data-bs-parent="qaAccordion">
+                <div id="questionThree" class="accordion-collapse collapse" data-bs-parent="#qaAccordion">
                     <div class="accordion-body">
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
                     </div>
                 </div>
              </div>
-
-
         </div>
     </section>
+
 
     <!-- Footer -->
     <footer>
