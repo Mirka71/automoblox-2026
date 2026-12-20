@@ -213,3 +213,14 @@ footer p{
     text-align: center;
     padding-bottom: 3rem; 
 }
+
+/* CAR PAGES */
+ .nav-tabs{
+    justify-content: center;
+}
+.car-details{
+        padding: 2rem 0 8rem 0;
+}
+.car-content{
+    padding: 5rem;
+}
