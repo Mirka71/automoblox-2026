@@ -27,10 +27,86 @@
             </div>
         </nav>
 
-    <!-- a9s image -->
-    <figure>
-        <img src="../images/a9s_large.jpg" alt="Image of a silver wooden Automoblox car." />
-    </figure>
+   <!-- a9s image -->
+    <section class="car-content">
+        <div class="row">
+            <article class="col-lg-6 col-md-12 col-12">
+                <figure>
+                    <img src="../images/a9s_large.jpg" alt="Image of a silver wooden Automoblox car." />
+                </figure>
+            </article>
+
+
+            <!-- a9s Blurb -->
+            <article class="col-lg-6 col-md-6 col-12">
+                <h2>The a9s</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et
+                    dolore
+                    magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex
+                    ea
+                    commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+                    fugiat
+                    nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt
+                    mollit
+                    anim id est laborum.</p>
+            </article>
+
+
+
+
+            <!-- Tabs -->
+            <!-- Added medium and large layouts using Bootstrap Grid -->
+            <div class="car-details col-lg-12 col-md-6 col-12">
+                <ul class="nav nav-tabs" id="descriptionTabs" role="tablist">
+                    <!-- Description Tab -->
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="materials-tab" data-bs-toggle="tab"
+                            data-bs-target="#materials-tab-pane" type="button" role="tab"
+                            aria-controls="materials-tab-pane" aria-selected="true">Materials</button>
+                    </li>
+                    <!-- Dimensions -->
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="dimensions-tab" data-bs-toggle="tab"
+                            data-bs-target="#dimensions-tab-pane" type="button" role="tab"
+                            aria-controls="dimensions-tab-pane" aria-selected="false">Dimensions</button>
+                    </li>
+                </ul>
+
+                <!-- Material Tab Content -->
+                <article class="tab-content" id="descriptionTabsContent">
+                    <div class="tab-pane fade show active" id="materials-tab-pane" role="tabpanel"
+                        aria-labelledby="materials-tab" tabindex="0">
+                        <h3>Materials</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore
+                            et dolore
+                            magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+                            aliquip
+                            ex
+                            ea commodo consequat.</p>
+                    </div>
+
+                    <!-- Dimensions Tab -->
+                    <div class="tab-pane fade" id="dimensions-tab-pane" role="tabpanel" aria-labelledby="dimensions-tab"
+                        tabindex="0">
+                        <h3>Dimensions</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore
+                            et dolore
+                            magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+                            aliquip
+                            ex
+                            ea commodo consequat.</p>
+                    </div>
+
+                </article>
+            </div>
+            </article>
+        </div>
+    </section>
+
+
 
     <!-- Footer -->
     <footer>
