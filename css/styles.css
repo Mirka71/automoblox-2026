@@ -1,10 +1,18 @@
+/* Import Montserrat Font from Google Fonts: https://fonts.google.com/specimen/Montserrat */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
 /* Created CSS variables */
 :root {
     --heading-color: rgb(116, 0, 0);
+    --heading-font: 'Montserrat';
 }
 
 body {
     background-color: rgb(255, 255, 255);
+}
+
+h1, h2, h3, a {
+    font-family: var(--heading-font), Arial, Helvetica, sans-serif;
 }
 
 
@@ -236,7 +244,7 @@ form{
 }
 .contact-form h3{
     text-align: center;
-    padding-top: 5rem;
+    padding-top: 7rem;
 }
 .submit-button{
     border-radius: 1rem;
