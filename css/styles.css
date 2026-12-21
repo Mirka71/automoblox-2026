@@ -6,6 +6,7 @@
 /* Created CSS variables */
 :root {
     --heading-color: rgb(116, 0, 0);
+    --accent-color: rgb(200, 14, 14);
     --heading-font: 'Montserrat';
     --body-font: 'Google Sans';
 }
@@ -47,7 +48,7 @@ nav {
 
 /* Change logo height */
 nav img {
-    height: 5vw;
+    height: 5rem;
 }
 
 .nav-links a {
@@ -67,7 +68,7 @@ nav img {
 
 .nav-links a:hover {
     text-decoration: underline;
-    color: rgb(200, 14, 14);
+    color: var(--accent-color);
 }
 
 /* Added stylish underlines to headings and used a YouTube video for guidance: https://youtu.be/dIUOWdwwZBw?si=3pXaUa7fGFpzJLOb */
@@ -82,7 +83,7 @@ nav img {
 
 /* Centered h3 Car Carousel heading */
 .carousel-caption h3 {
-    color: rgb(116, 0, 0);
+    color: var(--heading-color);
 }
 
 /* "Explore" -> Centered <a> Car Carousel */
@@ -104,19 +105,19 @@ nav img {
 .carousel-caption button:hover {
     box-shadow: 0 2px 5px 0 var(--heading-color);
     border: 0;
-    border-top: 1px solid rgb(200, 14, 14);
+    border-top: 1px solid var(--accent-color);
     transition: 0.6s;
 }
 
 /* Carousel Next/Prev Icons */
 .carousel-control-next svg {
-    color: rgb(255, 25, 25);
+    color: var(--accent-color);
     height: 3rem;
     width: 3rem;
 }
 
 .carousel-control-prev svg {
-    color: rgb(255, 25, 25);
+    color: var(--accent-color);
     height: 3rem;
     width: 3rem;
 }
@@ -278,6 +279,15 @@ footer p {
     transform: scale(1.07);
 }
 
+/* "View" Button - Collection Page */
+.card .btn{
+    background-color: var(--heading-color);
+}
+
+.card .btn:hover{
+    background-color: var(--accent-color);
+}
+
 /* CAR PAGES */
 .nav-tabs {
     justify-content: center;
@@ -318,6 +328,7 @@ form {
     padding-top: 7rem;
 }
 
+/* Contact submit button */
 .submit-button {
     border-radius: 1rem;
     box-shadow: 0 3px 6px 0 rgba(131, 131, 131, 0.693);
@@ -328,7 +339,7 @@ form {
 .submit-button:hover {
     box-shadow: 0 2px 5px 0 var(--heading-color);
     border: 0;
-    border-top: 1px solid rgb(200, 14, 14);
+    border-top: 1px solid var(--accent-color);
     transition: 0.6s;
 }
 
