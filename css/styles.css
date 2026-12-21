@@ -273,16 +273,16 @@ footer p {
     padding: 5rem;
 }
 
-/* Car Page - 3D hover animation with transform  */
-.car-content figure{
+/* Car Page - 3D hover animation with transform to every car page  */
+.car-content figure {
     perspective: 500px;
 }
 
-.car-content figure img{
-    transition: transform 0.7s ease;
+.car-content figure img {
+    transition: transform 0.8s ease;
 }
 
-.car-content figure img:hover{
+.car-content figure img:hover {
     transform: rotateY(10deg);
 }
 
