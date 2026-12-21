@@ -70,6 +70,16 @@ nav img {
     color: rgb(200, 14, 14);
 }
 
+/* Added stylish underlines to headings and used a YouTube video for guidance: https://youtu.be/dIUOWdwwZBw?si=3pXaUa7fGFpzJLOb */
+.heading-underline::after{
+    content: "";
+    display: block;
+    width: 30%;
+    height: 1px;
+    background-color: var(--heading-color);
+    margin: 0 auto;
+}
+
 /* Centered h3 Car Carousel heading */
 .carousel-caption h3 {
     color: rgb(116, 0, 0);
@@ -168,7 +178,7 @@ nav img {
 }
 
 .measure-plank figcaption {
-    padding: 2vw 7vw 5vw 7vw;
+    padding: 2vw 16vw 5vw 16vw;
 }
 
 /* Tools and meeting images */
