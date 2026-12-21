@@ -270,6 +270,14 @@ footer p {
     padding-bottom: 3rem;
 }
 
+/* Transform scale() to enlarge car images on hover */
+.collection-cards .card img{
+    transition: transform 0.7s ease;
+}
+.collection-cards .card:hover img{
+    transform: scale(1.07);
+}
+
 /* CAR PAGES */
 .nav-tabs {
     justify-content: center;
