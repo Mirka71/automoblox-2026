@@ -54,6 +54,11 @@
             <div class="field">
                 <label for="phone">Please Enter Your Phone Number:</label>
                 <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" />
+                
+                <!-- Popover for phone number format  -->
+                <button type="button" class="btn" data-bs-toggle="popover" data-bs-trigger="hover" data-bs-title="phone" data-bs-content="Example: xxx-xxx-xxxx">
+                    ?
+                </button>
             </div>
 
             <button class="submit-button" type="submit">Submit</button>
@@ -147,6 +152,7 @@
 
     <!-- JS File link -->
     <script src="../js/script.js"></script>
+    <script src="../js/popover.js"></script>
 </body>
 
 </html>
